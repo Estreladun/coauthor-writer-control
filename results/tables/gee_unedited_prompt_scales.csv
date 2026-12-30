@@ -1,0 +1,9 @@
+﻿feature,mean,std,model
+log_context_words,4.76477444901002,1.216042524627717,gee_unedited_prompt
+log_suggestion_words,2.5723074208316645,0.4829125308216322,gee_unedited_prompt
+log_query_index,2.0810023835875286,0.810762826558183,gee_unedited_prompt
+log_elapsed_seconds,5.401768529953081,0.9044533437718352,gee_unedited_prompt
+candidate_count,3.79817335243553,1.3357776090920968,gee_unedited_prompt
+jaccard,0.09536292416850892,0.07131452012203017,gee_unedited_prompt
+hedge_fraction,0.03363180515759313,0.10822036234785032,gee_unedited_prompt
+connector_fraction,0.082942335243553,0.19387380080475466,gee_unedited_prompt

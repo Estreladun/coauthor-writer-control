@@ -1,0 +1,19 @@
+{
+  "seed": 20261117,
+  "bootstrap_replicates": 1000,
+  "analyzed_sessions": 584,
+  "metadata_sessions": 615,
+  "writers": 47,
+  "displayed_rounds": 6348,
+  "eligible_rounds": 6345,
+  "accepted_rounds": 4645,
+  "acceptance_rate": 0.7320724980299448,
+  "acceptance_ci_low": 0.682113172783633,
+  "acceptance_ci_high": 0.7640159935435603,
+  "equal_writer_acceptance": 0.6762312466827032,
+  "excluded_rounds": 3,
+  "raw_get_events": 7050,
+  "reopened_rounds": 5,
+  "edited_prompt_sessions": 73,
+  "elapsed_seconds": 16.9747052192688
+}

@@ -1,0 +1,5 @@
+﻿model,feature_group,true_class,predicted_class,count
+RandomForest,A,0,0,940
+RandomForest,A,0,1,760
+RandomForest,A,1,0,2078
+RandomForest,A,1,1,2567

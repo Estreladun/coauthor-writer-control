@@ -1,0 +1,5 @@
+﻿model,feature_group,true_class,predicted_class,count
+Dummy,Baseline,0,0,0
+Dummy,Baseline,0,1,1700
+Dummy,Baseline,1,0,0
+Dummy,Baseline,1,1,4645

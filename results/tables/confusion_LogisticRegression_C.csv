@@ -1,0 +1,5 @@
+﻿model,feature_group,true_class,predicted_class,count
+LogisticRegression,C,0,0,920
+LogisticRegression,C,0,1,780
+LogisticRegression,C,1,0,1584
+LogisticRegression,C,1,1,3061

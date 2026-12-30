@@ -1,0 +1,35 @@
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Raw & Processed Datasets (recreate via scripts/acquire_mirror.py and scripts/preprocess.py)
+data/
+extensions/data/
+
+# Local runtime & caches
+runtime/python/
+runtime/matplotlib/
+runtime/cache/
+runtime/uv-cache/
+tmp/
+checkpoints/
+extensions/checkpoints/
+logs/
+extensions/logs/
+
+# Large generated bundles / offline HTML
+handoff/
+*.zip
+reports/dashboard_data.json
+reports/*.html
+results/audit/
